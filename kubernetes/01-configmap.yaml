@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: events-app-config
+  namespace: events-app
+data:
+  DB_URL: "jdbc:postgresql://postgres:5432/EventDB"
+  DB_USERNAME: "postgres"

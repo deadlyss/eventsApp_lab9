@@ -33,6 +33,7 @@ public class SecurityConfig {
                                 "/",
                                 "/events",
                                 "/events/*",
+                                "/instance",
                                 "/tickets/search",
                                 "/customers/new",
                                 "/customers/create",
